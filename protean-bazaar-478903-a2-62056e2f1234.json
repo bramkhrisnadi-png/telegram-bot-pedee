@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "protean-bazaar-478903-a2",
+  "private_key_id": "62056e2f12346e51f11149f1801cce8217260443",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCxCMYPL9lglncc\nOX6EID5Sxjyt7/KcW/QwK58hfVXz8S69IMJVxI8+F4CtxNOZuB+hB7YjbAwE5wXG\nNIBQP6zSvGCRYwpg1HAXRFfhqnl9p/TwI/3YEMwH/Jl4o3zKPf326ckpG7ud8c26\nYOL1/yiyrLAMeeNyYdWpIE5RdQu+spsCbHzFfgUbch6/ho0ZLminfAfJC38NZqi3\nlJIlPMFwkkB7jtc5W76LrWcZfFGvhOSI8FecOiFaoYmoNQ9BHYOUAluNpSryxse4\nu4nJGrWNuGN4XvsgTbJ7aHYpKFZdNISNH80uSxEIkjru1T12kA7Gk7iOj5a4Ab8r\ni1NSDzAPAgMBAAECggEAR/6lbS+sW1dVgSjwhpMGRWtQ6fuW0neiyqQyxs/N0LLY\nqxlTbsXM6xdrwT82PmFem4IjVCxwht3cv0pClGAQzHLHYtjAM7ixDQVCKAfH+I4B\nUleQt/m8v9K+Jw11hlnHmk5g/FLG7eiUHaOhKSFnT6JixfAbyzx2Q51bvEy5Rgd3\nKRL6zh+6C72dLq4nthMj7hy/69luQ7rgfcQ9EJRUKEVjXIkhtTjBPm+dcO5ZsrxY\nLM0o7nqb+fz3PmpFj8rAC5zH9onrK0yd5eT2MLoc4kyvjB8hk5bmGPFgi/mfPZvH\n3hO2tljc0XDPJ+tZHYBTs6PGUEWToy7dpdzdTyP+4QKBgQDeZu8UoafU7vfnGT58\ncQ39TuAttZAugtbzZZVLpasw0oNKH8+8P/pI39ELHWs9MzmebW2RjDWCGAGbzgCS\nH4sR1YWXuNK01UhK/7zn/g69+w1xFcVjXMtDis0RWcAWYg08eDN1AQRRS5+S1JP5\nXiYgqJmsaKruQtB5PNZ1njjkxQKBgQDLx07NmX8MI8wpKXUmBEWDzvB5XUaUnMMT\nQPg3lUNe7uG0rZ4A0z5H17q99Anoj0r6GXYxfdR+yeV/eXIxf5+9VY0i7h+iDqpk\nG+bPYgAeLqR5bXxgX2r68q/RzEY3YdL4r5KCHOm9S6DaMlv/RmPZGd7nQ2bUZ32R\nzqOfddAWwwKBgQC7QjY5y+cxXchz2AiJ5PMffqM5OW/eCaKNK9Ip8KMUp5uN9P0H\nh2LoqzMrRaj+zbvNDlw8Oa7wC+CG3EwUvORurrceSat4QUDujSf0ujCVe+YUen1J\nrV8kTqFd45DeB88XRConcSS+gosoqT6yr7gwtWU3CqYpmS5JdpUoUYGb9QKBgCZC\nwMAHrvwHiKC94PoHWUn7Q9l1svfaSyJFU5WUF/cuIQC8jGsZPptcnPpnZKjeprQ4\nraFzP7+ihs2dbtxuWv7AnmRNk3DpEgMD3h1YCC+ikE0gSncJ01tUz8Aze4eQfX0l\n8fsuFJDvLz9ory9J9xtfKSQA2sDMwZ3rz3r0MuLjAoGAHHbPJ/j5GiR1Y7Lj2Nvh\nQJD310JuhzROLNGBd7RGb4rOSo7XzNSQkq7B5d1OlA3PUK2TP9Z7gKC6rxKWkdKp\n1HMW9HTZaoMp+cx2s8YftLwPuZQQOOSbC28zfTKcSPyq8IumbE6x/iztr0Mp/9rX\nFc1Khn7TNhpg4QQr7EO7uSg=\n-----END PRIVATE KEY-----\n",
+  "client_email": "telegram-sheet-bot@protean-bazaar-478903-a2.iam.gserviceaccount.com",
+  "client_id": "111904249396679090047",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/telegram-sheet-bot%40protean-bazaar-478903-a2.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
